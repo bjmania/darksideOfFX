@@ -17,6 +17,13 @@ header p{margin:0;opacity:.85;font-size:14px}
 .card.top20{background:#fde8ec;border-color:#f0bccc}
 .legend{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin-bottom:12px;font-size:13.5px;line-height:1.9}
 .legend .tag{margin-left:0;margin-right:8px}
+.tipform{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin-bottom:12px}
+.tipform summary{cursor:pointer;font-weight:700;font-size:15px;color:#14213d}
+.tipform .tipnote{font-size:13px;color:#44536a;margin:8px 0;line-height:1.6}
+.tipform label{display:block;font-size:13px;font-weight:700;color:#33475e;margin:10px 0 4px}
+.tipform input[type=text],.tipform textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid #c9d2dd;border-radius:8px;font-size:14px;font-family:inherit}
+.tipform textarea{min-height:110px;resize:vertical}
+.tipform button{margin-top:12px;background:#14213d;color:#fff;border:0;border-radius:8px;padding:10px 22px;font-size:14px;font-weight:700;cursor:pointer}
 .no{font-weight:700;font-size:15px;color:#5a6b80;min-width:34px;text-align:right;padding-top:16px}
 .ic{width:52px;height:52px;border-radius:50%;flex:0 0 52px;object-fit:cover;background:#dbe4ee}
 .mono{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px;color:#5a6b80}
@@ -45,6 +52,21 @@ header p{margin:0;opacity:.85;font-size:14px}
 <div><span class="tag st">削除確定</span>削除後の復活なしと判断。</div>
 <div><span class="tag st">凍結</span>凍結を確認。</div>
 </div>
+<details class="tipform">
+<summary>疑惑Xアカウントのタレコミ（情報提供フォームを開く）</summary>
+<p class="tipnote">この一覧にない疑惑アカウントの情報提供を受け付けています。アカウントのハンドルや誘導先、被害の状況などをご記入ください。送信内容はメールで届きます。</p>
+<form action="https://formsubmit.co/bjmania@via.tokyo.jp" method="POST">
+<input type="hidden" name="_subject" value="【タレコミ】疑惑Xアカウントの情報提供">
+<input type="hidden" name="_next" value="https://raw.githack.com/bjmania/darksideOfFX/main/scam-accounts.html">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" style="display:none">
+<label for="tip-handle">疑惑アカウントのハンドル（@〜）</label>
+<input id="tip-handle" type="text" name="handle" placeholder="@example">
+<label for="tip-message">内容（誘導先・手口・被害状況など）※必須</label>
+<textarea id="tip-message" name="message" required placeholder="わかったことをご記入ください"></textarea>
+<button type="submit">送信する</button>
+</form>
+</details>
 <input id="q" type="search" placeholder="ハンドル・表示名で検索">
 <div class="card top20" data-s="coinspace_ mr.₿itcoin ">
 <div class="no">1</div>
